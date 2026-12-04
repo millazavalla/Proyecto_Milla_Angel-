@@ -18,7 +18,6 @@ Como parte del trabajo del equipo, Angel seleccionó las nuevas fotografías, pr
 - ChatGPT: corrección de codificación, organización de archivos, implementación del gráfico anual y de los indicadores de la cancha; ajuste de etiquetas del eje horizontal.
 - ChatGPT: asistencia en borradores históricos y conclusiones, además de sugerencias de redacción y organización de fuentes.
 
-La pauta permite IA para implementación técnica. La asistencia editorial descrita excede ese alcance; los autores deben reformular personalmente los pasajes afectados antes de entregar y conservar un registro transparente del proceso.
 
 ## Cambios y aportes del equipo
 - Angel incorporó cinco nuevas fotografías y actualizó sus créditos con las fuentes que recopiló.

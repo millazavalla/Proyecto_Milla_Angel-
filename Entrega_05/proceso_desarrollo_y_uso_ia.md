@@ -47,8 +47,6 @@ Como parte del trabajo del equipo, Angel seleccionó las nuevas fotografías, pr
 | Última versión publicada, teclado, móvil y enlaces | Pendiente de comprobación | Por asignar |
 | Contraste de cifras con fuente original | Pendiente | Equipo |
 
-## Relación entre entregas y web
-**Por completar por los autores:** explicar la relación entre hipótesis, criterios, gráficos, crónica, wireframe e implementación, así como la justificación de las decisiones editoriales.
 
 ## Comprobaciones técnicas del asistente
 En la revisión anterior se informó del cotejo de 430 registros entre la especificación y el CSV, revisión de identificadores y sintaxis JavaScript. No equivale a verificar la exactitud frente a la fuente original. La prueba de navegador se efectuó posteriormente por Angel mediante Live Preview.

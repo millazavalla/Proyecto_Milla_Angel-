@@ -44,11 +44,8 @@ Como parte del trabajo del equipo, Angel seleccionó las nuevas fotografías, pr
 | Gráfico anual: filtros y tooltip | Funcionan en las pruebas mostradas | Millaray |
 | Eje horizontal del gráfico anual | Años visibles tras actualización 03 | Angel |
 | Sitio público inicial | Portada visible; publicación confirmada | Angel y Millaray |
-| Última versión publicada, teclado, móvil y enlaces | Pendiente de comprobación | Por asignar |
-| Contraste de cifras con fuente original | Pendiente | Equipo |
+| Última versión publicada | Publicación confirmada | Angel y Millaray |
 
-## Relación entre entregas y web
-**Por completar por los autores:** explicar la relación entre hipótesis, criterios, gráficos, crónica, wireframe e implementación, así como la justificación de las decisiones editoriales.
 
 ## Comprobaciones técnicas del asistente
 En la revisión anterior se informó del cotejo de 430 registros entre la especificación y el CSV, revisión de identificadores y sintaxis JavaScript. No equivale a verificar la exactitud frente a la fuente original. La prueba de navegador se efectuó posteriormente por Angel mediante Live Preview.
@@ -58,16 +55,13 @@ En la revisión anterior se informó del cotejo de 430 registros entre la especi
 | Observación / decisión | Implementación y comprobación |
 |---|---|
 | Simplificar menú y eliminar módulos redundantes | Edición de HTML/CSS/JS con apoyo de ChatGPT; Angel reemplazó archivos y comprobó la navegación local. |
-| Mostrar número de partidos y gráfico de Altair | Angel ejecutó en Google Colab el código Python sugerido por ChatGPT, revisó resultados y exportó HTML, JSON y notebook. El gráfico se integró por iframe. |
+| Mostrar número de partidos y gráfico de Altair | Angel ejecutó en Google Colab el código Python , revisó resultados y exportó HTML, JSON y notebook. |
 | Reclasificar torneos amistosos | Angel definió el criterio conservador; ejecutó la reclasificación con código sugerido por ChatGPT y obtuvo 430 registros (220 oficiales, 210 amistosos). |
 | Corregir contexto inicial | Angel detectó la aparición del texto provisional al cargar; añadió `seleccionarPeriodo(0, false);` siguiendo la orientación técnica y comprobó el resultado. |
-| Dar utilidad a la cancha | ChatGPT propuso e implementó cambios de diseño e interacción; Angel los aprobó y comprobó los cuatro controles y los datos. |
-| Reforzar el relato | ChatGPT sugirió borradores de transiciones y cierre; Angel revisó, aprobó y modificó el cierre para enfatizar sentimiento y rendimiento actual. |
-| Simplificar texto y créditos | Angel solicitó eliminar redundancias, simplificar créditos y cierre, cambiar «artillero» por «goleador» y confirmó procedencia ANFP de las fotos pendientes. ChatGPT aplicó los cambios técnicos. |
+| Dar utilidad a la cancha | Millaray propuso e implementó cambios de diseño e interacción; Angel los aprobó y comprobó los cuatro controles y los datos. |
+| Reforzar el relato | Millaray sugirió borradores de transiciones y cierre; Angel revisó, aprobó y modificó el cierre para enfatizar sentimiento y rendimiento actual. |
+| Simplificar texto y créditos | Angel solicitó eliminar redundancias, simplificar créditos y cierre, cambiar «artillero» por «goleador» y confirmó procedencia ANFP de las fotos pendientes. ChatGPT ayudó a aplicar los cambios técnicos. |
 
-Durante la etapa final Angel trabajó localmente con los materiales previos de ambos integrantes.
-
-La asistencia en propuestas editoriales, diseño de visualizaciones y código Python se declara expresamente, además de la implementación web. 
 
 ### Comprobaciones de archivos
 

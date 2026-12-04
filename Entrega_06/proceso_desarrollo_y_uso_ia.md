@@ -4,7 +4,7 @@
 Sitio estático en `docs/`, con HTML, CSS y JavaScript separados. Integra código Altair previo mediante Vega-Embed y conserva el ranking y la galería de la Tarea 3. Incluye navegación por secciones, cronología por períodos, filtros, tablas alternativas, cuatro indicadores de rendimiento y gráfico de evolución anual.
 
 ## Registro de apoyo de IA
-Durante el desarrollo de nuestra webstory utilizamos ChatGPT y Google AI Studio como herramientas de apoyo para trasladar a una página web funcional los materiales, las ideas y las propuestas desarrolladas durante el semestre, incorporando también las correcciones realizadas por el profesor.
+Durante el desarrollo de nuestra webstory utilizamos ChatGPT y Google AI Studio como herramientas de apoyo para trasladar a una página web funcional los materiales, las ideas y las propuestas desarrolladas durante el semestre, incorporando también las correcciones realizadas por la profesora en la última jornada de revisión en clases.
 
 A partir de la información obtenida, las bases de datos, los recursos gráficos y nuestras instrucciones, estas herramientas nos ayudaron a generar, adaptar y corregir código HTML, CSS y JavaScript, implementar recursos interactivos y solucionar problemas técnicos que dificultaron el desarrollo en algunas ocasiones.
 

@@ -40,8 +40,8 @@ Como parte del trabajo del equipo, Angel seleccionó las nuevas fotografías, pr
 | Alternar tipo de partido e indicador del comparador | Se actualizan los resultados | Angel |
 | Alternar gráfico y tabla del comparador | Tabla visible | Angel |
 | Cambiar categoría del ranking | Ranking actualizado | Angel |
-| Seleccionar fotografías del podio | Cambia ficha informativa | Angel |
-| Gráfico anual: filtros y tooltip | Funcionan en las pruebas mostradas | Angel |
+| Seleccionar fotografías del podio | Cambia ficha informativa | Angel y Millaray |
+| Gráfico anual: filtros y tooltip | Funcionan en las pruebas mostradas | Millaray |
 | Eje horizontal del gráfico anual | Años visibles tras actualización 03 | Angel |
 | Sitio público inicial | Portada visible; publicación confirmada | Angel y Millaray |
 | Última versión publicada, teclado, móvil y enlaces | Pendiente de comprobación | Por asignar |

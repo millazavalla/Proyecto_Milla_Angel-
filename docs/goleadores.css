@@ -345,3 +345,31 @@
     }
   
 :root{--red:#CF243D;--blue:#11243D;--bg:#FFFFFF;} .page-container{max-width:none;padding:0 0 1rem;} .archetype-frame img{height:auto;} [hidden]{display:none!important;}
+
+/* Ficha interactiva de los goleadores */
+.photo-slot-card:focus-visible, .detail-nav button:focus-visible { outline: 3px solid #2378a8; outline-offset: 3px; }
+.photo-slot-card.is-active { box-shadow: 0 0 0 2px var(--red); }
+.slot-detail-drawer { display:block; background:var(--blue); color:#fff; border:0; border-radius:12px; padding:1.4rem 1.6rem; }
+.detail-nav { display:flex; align-items:center; justify-content:space-between; gap: .5rem; border-bottom:1px solid #ffffff26; padding-bottom:.85rem; margin-bottom:1.15rem; }
+.detail-nav button { border:1px solid #ffffff45; border-radius:6px; color:white; background:transparent; font:inherit; font-size:.85rem; font-weight:700; padding:.45rem .75rem; cursor:pointer; }
+.detail-nav button:hover { background:#ffffff18; }
+#slot-position { font-size:.8rem; color:#cbd5e1; }
+.detail-content { display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1.6fr); align-items:center; gap:2rem; }
+.detail-rank { color:#ff9aab; font-size:.83rem; font-weight:700; }
+.detail-identity h3 { margin:.15rem 0 .65rem; font-size:clamp(1.35rem, 2.5vw, 2rem); line-height:1.2; }
+.detail-total { display:flex; align-items:baseline; gap:.6rem; flex-wrap:wrap; }
+.detail-total strong { font-size:3.2rem; line-height:1; font-weight:900; }
+.detail-total span { color:#cbd5e1; font-size:.9rem; }
+.detail-bar { display:flex; height:20px; overflow:hidden; border-radius:5px; }
+.detail-bar span { transition:width .3s ease; }
+#slot-bar-oficial { background:var(--red); }
+#slot-bar-amistoso { background:#91bcd5; }
+.detail-legend { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.5rem; font-size:.9rem; margin:.4rem 0 1rem; }
+.detail-legend span { display:inline-flex; align-items:center; gap:.35rem; }
+.detail-legend i { width:10px; height:10px; border-radius:2px; background:var(--red); }
+.detail-legend span:last-child i { background:#91bcd5; }
+.detail-context { display:grid; grid-template-columns:1fr 1fr; gap:1rem; border-top:1px solid #ffffff26; padding-top:.85rem; }
+.detail-context span { font-size:.8rem; color:#a9c5d9; font-weight:700; }
+.detail-context p { margin:.2rem 0 0; font-size:.93rem; }
+@media(max-width:760px){ .slot-detail-drawer{padding:1rem;} .detail-content{grid-template-columns:1fr;gap:1rem;} .detail-context{grid-template-columns:1fr;gap:.65rem;} .podium-first{order:-1;} }
+@media(prefers-reduced-motion:reduce){ .detail-bar span{transition:none;} }

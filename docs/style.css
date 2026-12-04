@@ -1591,3 +1591,101 @@ code {
 .anual-tabla .tabla-desplazable { background: #fff; color: var(--color-azul-noche); border-radius: 6px; margin-top: .5rem; }
 .anual-tabla .tabla-datos { min-width: 310px; }
 @media(max-width: 600px) { .modulo-rendimiento-anual { padding: 16px; } .anual-controles { gap:.6rem; } }
+
+/* Entrega 06: navegación editorial y acceso a fuentes */
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .navegacion-principal, .boton-nav-principal { display: none; }
+  .boton-menu-movil { display: inline-flex; }
+  .menu-movil:not([hidden]) { display: block; }
+}
+@media (min-width: 1200px) {
+  .barra-superior-contenido { gap: 12px; }
+  .navegacion-principal { gap: 13px; }
+  .enlace-nav { font-size: .875rem; }
+  .marca-texto { font-size: .875rem; }
+  .boton-nav-principal { padding-inline: 12px; }
+}
+.pie-autoria a { color: inherit; text-decoration: underline; }
+
+/* Visualización Altair exportada desde Colab (Vega 6 aislado en iframe). */
+.altair-partidos { margin: 0 0 2rem; padding: 1rem; border: 1px solid #dbe2e8; border-radius: 12px; background: #fff; }
+.altair-partidos iframe { display: block; width: 100%; height: 410px; border: 0; }
+.altair-partidos details { margin-top: .75rem; }
+.altair-partidos summary { cursor: pointer; font-weight: 700; }
+@media (max-width: 700px) { .altair-partidos { padding: .65rem; } .altair-partidos iframe { height: 440px; } }
+
+/* Entrega 06: cancha interactiva con zonas y comparación por indicador */
+.cancha-instruccion{margin:0 0 1rem;color:#d5e0eb;font-size:.95rem}
+.cancha-campo{position:relative;isolation:isolate;aspect-ratio: 1000 / 560;min-height:300px;border-radius:10px;overflow:hidden;background:#19483e;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:1fr auto 1fr auto;gap:10px;padding:clamp(8px,2vw,28px);align-items:center}
+.cancha-campo .cancha-lineas-svg{z-index:-1}
+.cancha-iluminacion>*{fill:#f4cb66;opacity:0;transition:opacity .25s ease}
+[data-activa="victorias"] .luz-victorias,[data-activa="ataque"] .luz-ataque,[data-activa="defensa"] .luz-defensa,[data-activa="diferencia"] .luz-diferencia{opacity:.39}
+.cancha-campo .cancha-punto{min-width:0;width:100%;max-width:210px;justify-self:center;align-items:center;text-align:center;padding:clamp(6px,1.4vw,16px);gap:2px;background:#11243def;border:1px solid #a7c8bc;color:white;box-shadow:0 3px 10px #0a211f60;z-index:1}
+.cancha-campo .cancha-punto:hover{border-color:white}
+.cancha-campo .cancha-punto.activa{background:#ce203d;border:2px solid white;box-shadow:0 0 0 3px #ce203d55}
+.cancha-campo .zona-posicion{color:#c7dfeb;font-size:clamp(.62rem,1.15vw,.85rem);margin:0}
+.cancha-campo .activa .zona-posicion{color:#fff}
+.cancha-campo .zona-titulo{font-size:clamp(.8rem,1.65vw,1.25rem);line-height:1.15;margin:0;overflow-wrap:anywhere}
+.cancha-campo .zona-valor{font-size:clamp(1rem,2.4vw,1.85rem)!important;margin:0;line-height:1.2}
+.punto-defensa{grid-column:1;grid-row:2}.punto-victorias{grid-column:2;grid-row:2}.punto-ataque{grid-column:3;grid-row:2}.cancha-campo .punto-diferencia{grid-column:1/-1;grid-row:4;max-width:260px}
+.cancha-modulo .cancha-detalle{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px;padding-top:24px}
+.cancha-lider-valor{font-size:clamp(2.3rem,5vw,3.6rem);font-weight:900;line-height:1;margin:.5rem 0;color:#fff;font-variant-numeric:tabular-nums}
+.cancha-lider-nombre{font-size:1.18rem;font-weight:900;color:#ff9aa9;margin:0 0 .8rem}
+.cancha-comparacion h3{margin:0;font-size:1.05rem}.cancha-comparacion-unidad{margin:.25rem 0 .8rem;color:#c3d4e3;font-size:.85rem}
+.cancha-comparacion-fila{margin:.7rem 0}.cancha-fila-cabecera{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font-size:.85rem;line-height:1.35;color:#e3edf5}.cancha-fila-cabecera strong{flex:none;color:#fff;font-variant-numeric:tabular-nums}.cancha-comparacion-fila.lider .cancha-fila-cabecera{font-weight:700;color:#ff9aa9}
+.cancha-pista{height:9px;margin-top:5px;background:#25384e;border-radius:3px;position:relative;overflow:hidden}.cancha-pista.divergente:after{content:"";position:absolute;top:0;bottom:0;left:50%;width:1px;background:#fff;opacity:.8}.cancha-barra{position:absolute;top:0;height:100%;background:#82bddc;border-radius:2px}.cancha-comparacion-fila.lider .cancha-barra{background:#f56c82}
+@media(max-width:650px){.cancha-modulo{padding:12px}.cancha-campo{min-height:240px;gap:5px;padding:8px}.cancha-modulo .cancha-detalle{grid-template-columns:1fr;gap:22px}.cancha-campo .zona-posicion{font-size:.62rem}.cancha-campo .punto-diferencia{max-width:190px}.cancha-campo .zona-titulo{font-size:.8rem}.cancha-campo .zona-valor{font-size:1rem!important}}
+@media(prefers-reduced-motion:reduce){.cancha-iluminacion>*{transition:none}}
+
+.cancha-campo{width:100%;min-width:0}
+
+/* Refuerzo narrativo: Entrega 06 */
+.relato-hallazgo h3 { margin-bottom: .65rem; }
+.relato-caida { margin-top: 1.75rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,.18); }
+.relato-caida h3 { margin: 0 0 1rem; font-size: clamp(1.2rem,2vw,1.6rem); color: #fff; }
+.relato-caida-rejilla { display:grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap:1.5rem; margin: 1rem 0; }
+.relato-caida-rejilla > div { min-width:0; }
+.relato-caida-rejilla > div > span { display:block; color:#d8e5f2; font-size:.95rem; }
+.relato-caida-rejilla strong { display:block; color:#fff; font-size:clamp(1.65rem,3vw,2.5rem); line-height:1.25; margin:.35rem 0 .65rem; }
+.relato-caida-pista { height:.75rem; border-radius:4px; background:rgba(255,255,255,.12); overflow:hidden; }
+.relato-caida-barra { display:block; height:100%; border-radius:4px; }
+.relato-caida-barra.dorada { width:50.59%; background:#ff8094; }
+.relato-caida-barra.posterior { width:20%; background:#8ac9ec; }
+.relato-caida p { margin:1rem 0 0; color:#e2ebf5; }
+@media(max-width:600px){ .relato-caida-rejilla { grid-template-columns:1fr; gap:1rem; } }
+
+/* Cierre editorial: lectura en una sola columna y documentación al pie */
+.seccion-cierre .cierre-rejilla { display:block; max-width:850px; margin-inline:auto; }
+.seccion-cierre .cierre-texto-reservado { max-width:none; }
+.seccion-cierre .cierre-conclusiones .titulo-seccion { max-width:100%; }
+.pie-documentacion { margin-top:18px; }
+.pie-fuentes { border-top:1px solid rgba(255,255,255,.16); padding-top:14px; font-size:.875rem; }
+.pie-fuentes summary { cursor:pointer; width:fit-content; font-weight:700; color:inherit; }
+.pie-fuentes .lista-fuentes { margin-top:12px; max-width:850px; }
+.pie-fuentes a { color:inherit; text-decoration:underline; }
+.pie-fuentes summary:focus-visible { outline:2px solid #fff; outline-offset:4px; }
+
+/* Créditos institucionales en líneas independientes */
+.pie-autoria p { margin: 0 0 .25rem; }
+.pie-autoria p:last-child { margin-top: .55rem; }
+
+/* Entrega 06 — adaptación final a pantallas estrechas. */
+@media (max-width: 767px) {
+  html, body { width: 100%; max-width: 100%; }
+  body { overflow-x: clip; }
+  main, .seccion, .barra-superior, .contenedor { min-width: 0; max-width: 100%; }
+  .contenedor { padding-inline: 16px; }
+  .barra-superior-contenido { gap: 8px; }
+  .marca { min-width: 0; flex-shrink: 1; gap: 7px; }
+  .marca-texto { white-space: normal; font-size: clamp(.77rem, 3.45vw, .95rem); line-height: 1.15; }
+  .barra-acciones { flex: 0 0 auto; }
+  .boton-menu-movil { flex-shrink: 0; }
+  .portada-rejilla, .panel-periodo-rejilla, .comparador-controles, .cierre-rejilla { grid-template-columns: minmax(0, 1fr); }
+  .portada-rejilla > *, .panel-periodo-rejilla > *, .comparador-controles > *, .cancha-detalle > *, .cierre-rejilla > * { min-width: 0; max-width: 100%; }
+  .portada-titular { font-size: clamp(1.85rem, 8vw, 2.15rem); text-wrap: wrap; }
+  .portada-bajada-reservada, .portada-autores, .pie-autoria { overflow-wrap: break-word; }
+  .linea-tiempo-envoltorio, .tabla-desplazable, #vis-comparador, #vis-rendimiento-anual { min-width: 0; max-width: 100%; overflow-x: auto; }
+  .altair-partidos, .comparador-escenario, .modulo-rendimiento-anual, .cancha-modulo { min-width: 0; max-width: 100%; }
+  .altair-partidos iframe, #modulo-goleadores { max-width: 100%; }
+  .comparador-controles select, .anual-controles select { min-width: 0; max-width: 100%; }
+}

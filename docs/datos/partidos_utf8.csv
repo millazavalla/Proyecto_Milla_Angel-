@@ -1,6 +1,6 @@
 num_partido;año;Generación;Rival;Condición;Tipo;Competencia;Goles Chile;Goles Rival;Dif. Goles;Resultado;Ciudad
-410;1990;Generación 1990-1997;Brasil;Local;Oficial;Copa Expedito Teixeira;0;0;0;Empate;Santiago
-411;1990;Generación 1990-1997;Brasil;Visita;Oficial;Copa Expedito Teixeira;0;0;0;Empate;Belém
+410;1990;Generación 1990-1997;Brasil;Local;Amistoso;Copa Expedito Teixeira;0;0;0;Empate;Santiago
+411;1990;Generación 1990-1997;Brasil;Visita;Amistoso;Copa Expedito Teixeira;0;0;0;Empate;Belém
 412;1991;Generación 1990-1997;México;Visita;Amistoso;Partido amistoso;0;1;-1;Derrota;Veracruz
 413;1991;Generación 1990-1997;República de Irlanda;Visita;Amistoso;Partido amistoso;1;1;0;Empate;Dublín
 414;1991;Generación 1990-1997;Uruguay;Local;Amistoso;Partido amistoso;2;1;1;Victoria;Santiago
@@ -34,11 +34,11 @@ num_partido;año;Generación;Rival;Condición;Tipo;Competencia;Goles Chile;Goles
 442;1995;Generación 1990-1997;México;Visita;Amistoso;Partido amistoso;2;1;1;Victoria;Los Ángeles
 443;1995;Generación 1990-1997;Perú;Visita;Amistoso;Partido amistoso;0;6;-6;Derrota;Lima
 444;1995;Generación 1990-1997;Islandia;Local;Amistoso;Partido amistoso;1;1;0;Empate;Temuco
-445;1995;Generación 1990-1997;Irlanda del Norte;Local;Oficial;1995 Canada Cup;2;1;1;Victoria;Edmonton
-446;1995;Generación 1990-1997;Canadá;Visita;Oficial;1995 Canada Cup;2;1;1;Victoria;Edmonton
-447;1995;Generación 1990-1997;Nueva Zelanda;Local;Oficial;Copa Centenario del Fútbol Chileno;3;1;2;Victoria;Antofagasta
-448;1995;Generación 1990-1997;Paraguay;Local;Oficial;Copa Centenario del Fútbol Chileno;0;1;-1;Derrota;La Serena
-449;1995;Generación 1990-1997;Turquía;Local;Oficial;Copa Centenario del Fútbol Chileno;0;0;0;Empate;Santiago
+445;1995;Generación 1990-1997;Irlanda del Norte;Local;Amistoso;1995 Canada Cup;2;1;1;Victoria;Edmonton
+446;1995;Generación 1990-1997;Canadá;Visita;Amistoso;1995 Canada Cup;2;1;1;Victoria;Edmonton
+447;1995;Generación 1990-1997;Nueva Zelanda;Local;Amistoso;Copa Centenario del Fútbol Chileno;3;1;2;Victoria;Antofagasta
+448;1995;Generación 1990-1997;Paraguay;Local;Amistoso;Copa Centenario del Fútbol Chileno;0;1;-1;Derrota;La Serena
+449;1995;Generación 1990-1997;Turquía;Local;Amistoso;Copa Centenario del Fútbol Chileno;0;0;0;Empate;Santiago
 450;1995;Generación 1990-1997;Estados Unidos;Visita;Oficial;Copa América 1995;1;2;-1;Derrota;Paysandú
 451;1995;Generación 1990-1997;Argentina;Visita;Oficial;Copa América 1995;0;4;-4;Derrota;Paysandú
 452;1995;Generación 1990-1997;Bolivia;Local;Oficial;Copa América 1995;2;2;0;Empate;Paysandú
@@ -71,7 +71,7 @@ num_partido;año;Generación;Rival;Condición;Tipo;Competencia;Goles Chile;Goles
 479;1997;Generación 1990-1997;Perú;Local;Oficial;Clasificatorias Francia 1998;4;0;4;Victoria;Santiago
 480;1997;Generación 1990-1997;Guatemala;Local;Amistoso;Partido amistoso;4;1;3;Victoria;Antofagasta
 481;1997;Generación 1990-1997;Bolivia;Local;Oficial;Clasificatorias Francia 1998;3;0;3;Victoria;Santiago
-482;1998;Generación Francia '98;Irán;Visita;Oficial;1998 Carlsberg Cup;1;1;0;Empate;So Kon Po
+482;1998;Generación Francia '98;Irán;Visita;Amistoso;1998 Carlsberg Cup;1;1;0;Empate;So Kon Po
 483;1998;Generación Francia '98;Nueva Zelanda;Visita;Amistoso;Partido amistoso;0;0;0;Empate;Auckland
 484;1998;Generación Francia '98;Australia;Visita;Amistoso;Partido amistoso;1;0;1;Victoria;Melbourne
 485;1998;Generación Francia '98;Inglaterra;Visita;Amistoso;Partido amistoso;2;0;2;Victoria;Londres
@@ -100,9 +100,9 @@ num_partido;año;Generación;Rival;Condición;Tipo;Competencia;Goles Chile;Goles
 508;2000;Generación Francia '98;Estados Unidos;Local;Amistoso;Partido amistoso;1;2;-1;Derrota;Coquimbo
 509;2000;Generación Francia '98;Costa Rica;Visita;Amistoso;Partido amistoso;0;1;-1;Derrota;San José
 510;2000;Generación Francia '98;Guatemala;Visita;Amistoso;Partido amistoso;1;2;-1;Derrota;Ciudad de Guatemala
-511;2000;Generación Francia '98;Australia;Local;Oficial;Copa Ciudad de Valparaíso;2;1;1;Victoria;Valparaíso
-512;2000;Generación Francia '98;Bulgaria;Local;Oficial;Copa Ciudad de Valparaíso;3;2;1;Victoria;Valparaíso
-513;2000;Generación Francia '98;Eslovaquia;Local;Oficial;Copa Ciudad de Valparaíso;0;2;-2;Derrota;Valparaíso
+511;2000;Generación Francia '98;Australia;Local;Amistoso;Copa Ciudad de Valparaíso;2;1;1;Victoria;Valparaíso
+512;2000;Generación Francia '98;Bulgaria;Local;Amistoso;Copa Ciudad de Valparaíso;3;2;1;Victoria;Valparaíso
+513;2000;Generación Francia '98;Eslovaquia;Local;Amistoso;Copa Ciudad de Valparaíso;0;2;-2;Derrota;Valparaíso
 514;2000;Generación Francia '98;Honduras;Local;Amistoso;Partido amistoso;5;2;3;Victoria;Santiago
 515;2000;Generación Francia '98;Argentina;Visita;Oficial;Clasificatorias Corea/Japón 2002;1;4;-3;Derrota;Buenos Aires
 516;2000;Generación Francia '98;Perú;Local;Oficial;Clasificatorias Corea/Japón 2002;1;1;0;Empate;Santiago
@@ -167,8 +167,8 @@ num_partido;año;Generación;Rival;Condición;Tipo;Competencia;Goles Chile;Goles
 575;2006;Generación Francia '98;Costa de Marfil;Local;Amistoso;Partido amistoso;1;1;0;Empate;Vittel
 576;2006;Generación Francia '98;Suecia;Visita;Amistoso;Partido amistoso;1;1;0;Empate;Solna
 577;2006;Generación Francia '98;Colombia;Local;Amistoso;Partido amistoso;1;2;-1;Derrota;Santiago
-578;2006;Generación Francia '98;Perú;Local;Oficial;Copa del Pacífico 2006;3;2;1;Victoria;Viña del Mar
-579;2006;Generación Francia '98;Perú;Visita;Oficial;Copa del Pacífico 2006;1;0;1;Victoria;Tacna
+578;2006;Generación Francia '98;Perú;Local;Amistoso;Copa del Pacífico 2006;3;2;1;Victoria;Viña del Mar
+579;2006;Generación Francia '98;Perú;Visita;Amistoso;Copa del Pacífico 2006;1;0;1;Victoria;Tacna
 580;2006;Generación Francia '98;Paraguay;Local;Amistoso;Partido amistoso;3;2;1;Victoria;Viña del Mar
 581;2007;Generación Dorada;Venezuela;Visita;Amistoso;Partido amistoso;1;0;1;Victoria;Maracaibo
 582;2007;Generación Dorada;Brasil;Visita;Amistoso;Partido amistoso;0;4;-4;Derrota;Gotemburgo
@@ -183,8 +183,8 @@ num_partido;año;Generación;Rival;Condición;Tipo;Competencia;Goles Chile;Goles
 591;2007;Generación Dorada;Brasil;Visita;Oficial;Copa América 2007;0;3;-3;Derrota;Maturín
 592;2007;Generación Dorada;México;Visita;Oficial;Copa América 2007;0;0;0;Empate;Puerto La Cruz
 593;2007;Generación Dorada;Brasil;Local;Oficial;Copa América 2007;1;6;-5;Derrota;Puerto La Cruz
-594;2007;Generación Dorada;Suiza;Visita;Oficial;Turnier der Kontinente 2007;1;2;-1;Derrota;Viena
-595;2007;Generación Dorada;Austria;Visita;Oficial;Turnier der Kontinente 2007;2;0;2;Victoria;Viena
+594;2007;Generación Dorada;Suiza;Visita;Amistoso;Turnier der Kontinente 2007;1;2;-1;Derrota;Viena
+595;2007;Generación Dorada;Austria;Visita;Amistoso;Turnier der Kontinente 2007;2;0;2;Victoria;Viena
 596;2007;Generación Dorada;Argentina;Visita;Oficial;Clasificatorias Sudáfrica 2010;0;2;-2;Derrota;Buenos Aires
 597;2007;Generación Dorada;Perú;Local;Oficial;Clasificatorias Sudáfrica 2010;2;0;2;Victoria;Santiago
 598;2007;Generación Dorada;Uruguay;Visita;Oficial;Clasificatorias Sudáfrica 2010;2;2;0;Empate;Montevideo
@@ -207,8 +207,8 @@ num_partido;año;Generación;Rival;Condición;Tipo;Competencia;Goles Chile;Goles
 615;2009;Generación Dorada;Sudáfrica;Visita;Amistoso;Partido amistoso;2;0;2;Victoria;Polokwane
 616;2009;Generación Dorada;Perú;Visita;Oficial;Clasificatorias Sudáfrica 2010;3;1;2;Victoria;Lima
 617;2009;Generación Dorada;Uruguay;Local;Oficial;Clasificatorias Sudáfrica 2010;0;0;0;Empate;Santiago
-618;2009;Generación Dorada;Japón;Visita;Oficial;2009 Kirin Cup;0;4;-4;Derrota;Osaka
-619;2009;Generación Dorada;Bélgica;Visita;Oficial;2009 Kirin Cup;1;1;0;Empate;Chiba
+618;2009;Generación Dorada;Japón;Visita;Amistoso;2009 Kirin Cup;0;4;-4;Derrota;Osaka
+619;2009;Generación Dorada;Bélgica;Visita;Amistoso;2009 Kirin Cup;1;1;0;Empate;Chiba
 620;2009;Generación Dorada;Paraguay;Visita;Oficial;Clasificatorias Sudáfrica 2010;2;0;2;Victoria;Asunción
 621;2009;Generación Dorada;Bolivia;Local;Oficial;Clasificatorias Sudáfrica 2010;4;0;4;Victoria;Santiago
 622;2009;Generación Dorada;Dinamarca;Visita;Amistoso;Partido amistoso;2;1;1;Victoria;Brøndby
@@ -252,8 +252,8 @@ num_partido;año;Generación;Rival;Condición;Tipo;Competencia;Goles Chile;Goles
 660;2011;Generación Dorada;Paraguay;Local;Amistoso;Partido amistoso;3;2;1;Victoria;La Serena
 661;2012;Generación Dorada;Paraguay;Visita;Amistoso;Partido amistoso;0;2;-2;Derrota;Luque
 662;2012;Generación Dorada;Ghana;Local;Amistoso;Partido amistoso;1;1;0;Empate;Chester
-663;2012;Generación Dorada;Perú;Local;Oficial;Copa del Pacífico 2012;3;1;2;Victoria;Arica
-664;2012;Generación Dorada;Perú;Visita;Oficial;Copa del Pacífico 2012;3;0;3;Victoria;Tacna
+663;2012;Generación Dorada;Perú;Local;Amistoso;Copa del Pacífico 2012;3;1;2;Victoria;Arica
+664;2012;Generación Dorada;Perú;Visita;Amistoso;Copa del Pacífico 2012;3;0;3;Victoria;Tacna
 665;2012;Generación Dorada;Bolivia;Visita;Oficial;Clasificatorias Brasil 2014;2;0;2;Victoria;La Paz
 666;2012;Generación Dorada;Venezuela;Visita;Oficial;Clasificatorias Brasil 2014;2;0;2;Victoria;Puerto La Cruz
 667;2012;Generación Dorada;Ecuador;Visita;Amistoso;Partido amistoso;0;3;-3;Derrota;Nueva York
@@ -321,8 +321,8 @@ num_partido;año;Generación;Rival;Condición;Tipo;Competencia;Goles Chile;Goles
 729;2016;Generación Dorada;Perú;Local;Oficial;Clasificatorias Rusia 2018;2;1;1;Victoria;Santiago
 730;2016;Generación Dorada;Colombia;Visita;Oficial;Clasificatorias Rusia 2018;0;0;0;Empate;Barranquilla
 731;2016;Generación Dorada;Uruguay;Local;Oficial;Clasificatorias Rusia 2018;3;1;2;Victoria;Santiago
-732;2017;Generación Dorada;Croacia;Local;Oficial;2017 China Cup;1;1;0;Empate;Nanning
-733;2017;Generación Dorada;Islandia;Visita;Oficial;2017 China Cup;1;0;1;Victoria;Nanning
+732;2017;Generación Dorada;Croacia;Local;Amistoso;2017 China Cup;1;1;0;Empate;Nanning
+733;2017;Generación Dorada;Islandia;Visita;Amistoso;2017 China Cup;1;0;1;Victoria;Nanning
 734;2017;Generación Dorada;Argentina;Visita;Oficial;Clasificatorias Rusia 2018;0;1;-1;Derrota;Buenos Aires
 735;2017;Generación Dorada;Venezuela;Local;Oficial;Clasificatorias Rusia 2018;3;1;2;Victoria;Santiago
 736;2017;Generación Dorada;Burkina Faso;Local;Amistoso;Partido amistoso;3;0;3;Victoria;Santiago
@@ -387,8 +387,8 @@ num_partido;año;Generación;Rival;Condición;Tipo;Competencia;Goles Chile;Goles
 795;2022;Post Generación Dorada;Brasil;Visita;Oficial;Clasificatorias Catar 2022;0;4;-4;Derrota;Río de Janeiro
 796;2022;Post Generación Dorada;Uruguay;Local;Oficial;Clasificatorias Catar 2022;0;2;-2;Derrota;Santiago
 797;2022;Post Generación Dorada;Corea del Sur;Visita;Amistoso;Partido amistoso;0;2;-2;Derrota;Daejeon
-798;2022;Post Generación Dorada;Túnez;Local;Oficial;2022 Kirin Cup;0;2;-2;Derrota;Kobe
-799;2022;Post Generación Dorada;Ghana;Local;Oficial;2022 Kirin Cup;0;0;0;Empate;Osaka
+798;2022;Post Generación Dorada;Túnez;Local;Amistoso;2022 Kirin Cup;0;2;-2;Derrota;Kobe
+799;2022;Post Generación Dorada;Ghana;Local;Amistoso;2022 Kirin Cup;0;0;0;Empate;Osaka
 800;2022;Post Generación Dorada;Marruecos;Visita;Amistoso;Partido amistoso;0;2;-2;Derrota;Cornellà de Llobregat
 801;2022;Post Generación Dorada;Catar;Visita;Amistoso;Partido amistoso;2;2;0;Empate;Viena
 802;2022;Post Generación Dorada;Polonia;Visita;Amistoso;Partido amistoso;0;1;-1;Derrota;Varsovia
@@ -425,7 +425,7 @@ num_partido;año;Generación;Rival;Condición;Tipo;Competencia;Goles Chile;Goles
 833;2025;Post Generación Dorada;Perú;Local;Amistoso;Partido amistoso;2;1;1;Victoria;Santiago
 834;2025;Post Generación Dorada;Rusia;Visita;Amistoso;Partido amistoso;2;0;2;Victoria;Sochi
 835;2025;Post Generación Dorada;Perú;Local;Amistoso;Partido amistoso;2;1;1;Victoria;Sochi
-836;2026;Post Generación Dorada;Cabo Verde;Local;Oficial;FIFA Series 2026 New Zealand;4;2;2;Victoria;Auckland
-837;2026;Post Generación Dorada;Nueva Zelanda;Visita;Oficial;FIFA Series 2026 New Zealand;1;4;-3;Derrota;Auckland
+836;2026;Post Generación Dorada;Cabo Verde;Local;Amistoso;FIFA Series 2026 New Zealand;4;2;2;Victoria;Auckland
+837;2026;Post Generación Dorada;Nueva Zelanda;Visita;Amistoso;FIFA Series 2026 New Zealand;1;4;-3;Derrota;Auckland
 838;2026;Post Generación Dorada;Portugal;Visita;Amistoso;Partido amistoso;1;2;-1;Derrota;Oeiras
 839;2026;Post Generación Dorada;RD del Congo;Visita;Amistoso;Partido amistoso;2;1;1;Victoria;Orleans

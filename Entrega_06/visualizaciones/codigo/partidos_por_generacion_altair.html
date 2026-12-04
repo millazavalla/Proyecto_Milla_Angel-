@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@6"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@7"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300, "stroke": null}, "axis": {"labelFontSize": 12, "titleFontSize": 13}, "title": {"anchor": "start", "fontSize": 20}}, "layer": [{"data": {"name": "data-065e33fd799f22a9e03bb87ceb88cc75"}, "mark": {"type": "bar", "cornerRadiusEnd": 3}, "encoding": {"color": {"field": "Tipo", "legend": {"title": null}, "scale": {"domain": ["Oficial", "Amistoso"], "range": ["#CE203D", "#142940"]}, "type": "nominal"}, "order": {"field": "orden_tipo", "sort": "ascending", "type": "quantitative"}, "tooltip": [{"field": "Generaci\u00f3n", "type": "nominal"}, {"field": "Tipo", "type": "nominal"}, {"field": "Partidos", "type": "quantitative"}], "x": {"field": "Partidos", "scale": {"domain": [0, 185]}, "title": "Cantidad de partidos", "type": "quantitative"}, "y": {"field": "Generaci\u00f3n", "sort": ["Generaci\u00f3n 1990-1997", "Generaci\u00f3n Francia '98", "Generaci\u00f3n Dorada", "Post Generaci\u00f3n Dorada"], "title": null, "type": "nominal"}}, "title": "\u00bfCu\u00e1nto jug\u00f3 cada generaci\u00f3n?"}, {"data": {"name": "data-645fae9ad5771f0105f0468c36963ece"}, "mark": {"type": "text", "color": "white", "fontSize": 15, "fontWeight": "bold"}, "encoding": {"text": {"field": "Partidos", "type": "quantitative"}, "x": {"field": "centro", "type": "quantitative"}, "y": {"field": "Generaci\u00f3n", "sort": ["Generaci\u00f3n 1990-1997", "Generaci\u00f3n Francia '98", "Generaci\u00f3n Dorada", "Post Generaci\u00f3n Dorada"], "title": null, "type": "nominal"}}}, {"data": {"name": "data-34150c22960b6b205b1ab5b8c025a2f1"}, "mark": {"type": "text", "align": "left", "color": "#142940", "dx": 8, "fontSize": 15, "fontWeight": "bold"}, "encoding": {"text": {"field": "Partidos", "type": "quantitative"}, "x": {"field": "Partidos", "type": "quantitative"}, "y": {"field": "Generaci\u00f3n", "sort": ["Generaci\u00f3n 1990-1997", "Generaci\u00f3n Francia '98", "Generaci\u00f3n Dorada", "Post Generaci\u00f3n Dorada"], "title": null, "type": "nominal"}}}], "height": 280, "width": 600, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json", "datasets": {"data-065e33fd799f22a9e03bb87ceb88cc75": [{"Generaci\u00f3n": "Generaci\u00f3n 1990-1997", "Tipo": "Amistoso", "Partidos": 40, "orden_tipo": 1}, {"Generaci\u00f3n": "Generaci\u00f3n 1990-1997", "Tipo": "Oficial", "Partidos": 32, "orden_tipo": 0}, {"Generaci\u00f3n": "Generaci\u00f3n Dorada", "Tipo": "Amistoso", "Partidos": 82, "orden_tipo": 1}, {"Generaci\u00f3n": "Generaci\u00f3n Dorada", "Tipo": "Oficial", "Partidos": 85, "orden_tipo": 0}, {"Generaci\u00f3n": "Generaci\u00f3n Francia '98", "Tipo": "Amistoso", "Partidos": 46, "orden_tipo": 1}, {"Generaci\u00f3n": "Generaci\u00f3n Francia '98", "Tipo": "Oficial", "Partidos": 53, "orden_tipo": 0}, {"Generaci\u00f3n": "Post Generaci\u00f3n Dorada", "Tipo": "Amistoso", "Partidos": 42, "orden_tipo": 1}, {"Generaci\u00f3n": "Post Generaci\u00f3n Dorada", "Tipo": "Oficial", "Partidos": 50, "orden_tipo": 0}], "data-645fae9ad5771f0105f0468c36963ece": [{"Generaci\u00f3n": "Generaci\u00f3n 1990-1997", "Tipo": "Oficial", "Partidos": 32, "orden_tipo": 0, "fin": 32, "centro": 16.0}, {"Generaci\u00f3n": "Generaci\u00f3n 1990-1997", "Tipo": "Amistoso", "Partidos": 40, "orden_tipo": 1, "fin": 72, "centro": 52.0}, {"Generaci\u00f3n": "Generaci\u00f3n Dorada", "Tipo": "Oficial", "Partidos": 85, "orden_tipo": 0, "fin": 85, "centro": 42.5}, {"Generaci\u00f3n": "Generaci\u00f3n Dorada", "Tipo": "Amistoso", "Partidos": 82, "orden_tipo": 1, "fin": 167, "centro": 126.0}, {"Generaci\u00f3n": "Generaci\u00f3n Francia '98", "Tipo": "Oficial", "Partidos": 53, "orden_tipo": 0, "fin": 53, "centro": 26.5}, {"Generaci\u00f3n": "Generaci\u00f3n Francia '98", "Tipo": "Amistoso", "Partidos": 46, "orden_tipo": 1, "fin": 99, "centro": 76.0}, {"Generaci\u00f3n": "Post Generaci\u00f3n Dorada", "Tipo": "Oficial", "Partidos": 50, "orden_tipo": 0, "fin": 50, "centro": 25.0}, {"Generaci\u00f3n": "Post Generaci\u00f3n Dorada", "Tipo": "Amistoso", "Partidos": 42, "orden_tipo": 1, "fin": 92, "centro": 71.0}], "data-34150c22960b6b205b1ab5b8c025a2f1": [{"Generaci\u00f3n": "Generaci\u00f3n 1990-1997", "Partidos": 72}, {"Generaci\u00f3n": "Generaci\u00f3n Dorada", "Partidos": 167}, {"Generaci\u00f3n": "Generaci\u00f3n Francia '98", "Partidos": 99}, {"Generaci\u00f3n": "Post Generaci\u00f3n Dorada", "Partidos": 92}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>

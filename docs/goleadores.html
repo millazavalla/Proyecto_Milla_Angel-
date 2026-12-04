@@ -25,9 +25,7 @@
 <div class="archetype-frame">
 <img alt="Jugadores de la Selección Chilena de Fútbol celebrando un gol en cancha" src="./assets/img/celebracion-chile.jpg"/>
 </div>
-<figcaption class="archetype-caption">
-<strong>Celebración de La Roja en cancha:</strong> jugadores chilenos festejan una anotación vistiendo la camiseta nacional.
-         · Crédito fotográfico pendiente de verificación.</figcaption>
+<figcaption class="archetype-caption">Foto: ANFP</figcaption>
 </figure>
 </section>
 <section aria-labelledby="titulo-grafico" class="data-story-section" id="grafico">
@@ -45,13 +43,9 @@
 <button aria-pressed="false" class="seg-btn" data-filter="amistosos" type="button">Solo amistosos</button>
 </div>
 <div class="chart-actions-right">
-<button class="btn-soft" id="btn-sort" type="button">Ordenar: Total</button>
+<button class="btn-soft" id="btn-sort" type="button">Ordenar: Mayor a menor</button>
 <button aria-expanded="false" class="btn-outline" id="btn-toggle-view" type="button">Ver tabla accesible</button>
 </div>
-</div>
-<div aria-live="polite" class="filter-status-line">
-<span id="status-text">Mostrando: <strong>Goles oficiales + Goles en amistosos (Total de goles)</strong> · Orden: <strong>Total de goles (mayor a menor)</strong></span>
-<span>Unidad: <strong>goles</strong></span>
 </div>
 <div aria-label="Leyenda del gráfico" class="legend-row">
 <span class="legend-item">
@@ -85,24 +79,25 @@
 <tbody id="table-body"></tbody>
 </table>
 </div>
-<p class="chart-source">Fuente declarada en la Tarea 3: ANFP / FIFA / RSSSF. Registros y fecha de corte pendientes de cotejo por el equipo. Las cifras corresponden a carreras internacionales, no solo a 1990–2026.</p>
+<p class="chart-source">Fuentes: FIFA, ANFP y RSSSF.</p>
 </div>
 </div>
 </section>
 <section aria-labelledby="titulo-galeria" class="gallery-section" id="galeria">
 <h2 class="section-title" id="titulo-galeria">Los goleadores en fotos</h2>
 <p class="gallery-intro">
-        El podio histórico del gol en la Selección Chilena de Fútbol: Alexis Sánchez en lo más alto, escoltado por Eduardo Vargas y Marcelo Salas.
+        Selecciona a uno de los tres máximos goleadores para conocer su trayectoria y cómo se distribuyen sus anotaciones.
       </p>
 <div aria-label="Podio de los tres máximos goleadores de La Roja" class="podium-grid" role="list">
 <div class="podium-column podium-second" role="listitem">
-<button aria-pressed="false" class="photo-slot-card" data-slot="1" type="button">
+<button aria-controls="slot-detail-drawer" aria-pressed="false" class="photo-slot-card" data-slot="1" type="button">
 <div class="photo-frame">
 <img alt="Eduardo Vargas celebrando con la camiseta número 19 de la Selección Chilena" src="./assets/img/edu.jpg"/>
 </div>
 <span class="photo-slot-index">2.º lugar histórico</span>
 <p class="photo-slot-title">Eduardo Vargas</p>
 <p class="photo-slot-caption">29 oficiales · 16 amistosos</p>
+<span class="photo-slot-caption" style="display:block">Foto: ANFP</span>
 </button>
 <div aria-hidden="true" class="podium-step step-second">
 <span class="podium-step-rank">2.º</span>
@@ -110,13 +105,14 @@
 </div>
 </div>
 <div class="podium-column podium-first" role="listitem">
-<button aria-pressed="true" class="photo-slot-card is-active" data-slot="0" type="button">
+<button aria-controls="slot-detail-drawer" aria-pressed="true" class="photo-slot-card is-active" data-slot="0" type="button">
 <div class="photo-frame">
 <img alt="Alexis Sánchez vistiendo el buzo azul y rojo de la Selección Chilena de Fútbol" src="./assets/img/alexis.jpg"/>
 </div>
 <span class="photo-slot-index">1.º lugar histórico</span>
 <p class="photo-slot-title">Alexis Sánchez</p>
 <p class="photo-slot-caption">30 oficiales · 21 amistosos</p>
+<span class="photo-slot-caption" style="display:block">Foto: ANFP</span>
 </button>
 <div aria-hidden="true" class="podium-step step-first">
 <span class="podium-step-rank">1.º</span>
@@ -124,13 +120,14 @@
 </div>
 </div>
 <div class="podium-column podium-third" role="listitem">
-<button aria-pressed="false" class="photo-slot-card" data-slot="2" type="button">
+<button aria-controls="slot-detail-drawer" aria-pressed="false" class="photo-slot-card" data-slot="2" type="button">
 <div class="photo-frame">
 <img alt="Marcelo Salas celebrando con el dedo índice en alto y la camiseta número 11 de Chile" src="./assets/img/marcelo.jpg"/>
 </div>
 <span class="photo-slot-index">3.º lugar histórico</span>
 <p class="photo-slot-title">Marcelo Salas</p>
 <p class="photo-slot-caption">22 oficiales · 15 amistosos</p>
+<span class="photo-slot-caption" style="display:block">Foto: ANFP</span>
 </button>
 <div aria-hidden="true" class="podium-step step-third">
 <span class="podium-step-rank">3.º</span>
@@ -138,23 +135,24 @@
 </div>
 </div>
 </div>
-<div aria-live="polite" class="slot-detail-drawer" id="slot-detail-drawer">
-<div>
-<div class="slot-detail-label">Fotografía seleccionada</div>
-<div class="slot-detail-val" id="slot-det-title">Fotografía 01 — Alexis Sánchez</div>
-</div>
-<div>
-<div class="slot-detail-label">Registro histórico</div>
-<div class="slot-detail-val" id="slot-det-player">51 goles totales (30 oficiales · 21 amistosos)</div>
-</div>
-<div>
-<div class="slot-detail-label">Periodo en selección</div>
-<div class="slot-detail-val" id="slot-det-context">2006 – Presente · Máximo artillero histórico</div>
-</div>
-<div>
-<div class="slot-detail-label">Logros destacados</div>
-<div class="slot-detail-val" id="slot-det-credit">Bicampeón de América (2015, 2016)</div>
-</div>
+<div class="slot-detail-drawer" id="slot-detail-drawer">
+  <div class="detail-nav">
+    <button type="button" id="slot-prev" aria-label="Goleador anterior">← Anterior</button>
+    <span id="slot-position">1 de 3</span>
+    <button type="button" id="slot-next" aria-label="Siguiente goleador">Siguiente →</button>
+  </div>
+  <div class="detail-content" id="detail-content" aria-live="polite" aria-atomic="true">
+    <div class="detail-identity">
+      <span class="detail-rank" id="slot-rank">1.º lugar histórico</span>
+      <h3 id="slot-det-title">Alexis Sánchez</h3>
+      <div class="detail-total"><strong id="slot-total">51</strong><span>goles con La Roja</span></div>
+    </div>
+    <div class="detail-breakdown">
+      <div class="detail-bar" aria-hidden="true"><span id="slot-bar-oficial" style="width:58.8235%"></span><span id="slot-bar-amistoso" style="width:41.1765%"></span></div>
+      <div class="detail-legend"><span><i></i><strong id="slot-oficial">30</strong> oficiales</span><span><i></i><strong id="slot-amistoso">21</strong> amistosos</span></div>
+      <div class="detail-context"><div><span>Trayectoria</span><p id="slot-det-context">2006 – Presente · Máximo goleador histórico</p></div><div><span>Logros</span><p id="slot-det-credit">Bicampeón de América (2015, 2016)</p></div></div>
+    </div>
+  </div>
 </div>
 </section>
 </main>

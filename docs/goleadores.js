@@ -17,7 +17,7 @@
 
     const barsContainer = document.getElementById("bars-container");
     const tableBody = document.getElementById("table-body");
-    const statusText = document.getElementById("status-text");
+
 
     function getValor(g) {
       if (filtroActual === "oficiales") return g.oficiales;
@@ -44,6 +44,7 @@
           </div>
         `;
       }).join("");
+      document.querySelector(".axis-total-label").textContent = filtroActual === "total" ? "Total" : "Goles";
 
       tableBody.innerHTML = lista.map(g => `
         <tr>
@@ -54,12 +55,6 @@
         </tr>
       `).join("");
 
-      const etiquetas = {
-        total: "Goles oficiales + Goles en amistosos (Total de goles)",
-        oficiales: "Solo goles oficiales",
-        amistosos: "Solo goles en amistosos"
-      };
-      statusText.innerHTML = `Mostrando: <strong>${etiquetas[filtroActual]}</strong> · Orden: <strong>${ordenDesc ? "Mayor a menor" : "Menor a mayor"}</strong>`;
     }
 
     document.querySelectorAll(".seg-btn").forEach(btn => {
@@ -89,40 +84,49 @@
 
     const fichasPodio = [
       {
-        titulo: "Fotografía 01 — Alexis Sánchez",
-        registro: "51 goles totales (30 oficiales · 21 amistosos)",
-        contexto: "2006 – Presente · Máximo artillero histórico",
+        titulo: "Alexis Sánchez",
+        contexto: "2006 – Presente · Máximo goleador histórico",
         logros: "Bicampeón de América (2015, 2016)"
       },
       {
-        titulo: "Fotografía 02 — Eduardo Vargas",
-        registro: "45 goles totales (29 oficiales · 16 amistosos)",
+        titulo: "Eduardo Vargas",
         contexto: "2009 – Presente · Goleador histórico en Copa América",
         logros: "Bicampeón de América (2015, 2016) y Botín de Oro"
       },
       {
-        titulo: "Fotografía 03 — Marcelo Salas",
-        registro: "37 goles totales (22 oficiales · 15 amistosos)",
+        titulo: "Marcelo Salas",
         contexto: "1994 – 2007 · Referente histórico de Francia 1998",
         logros: "4 goles en la Copa Mundial de la FIFA 1998"
       }
     ];
 
-    document.querySelectorAll(".photo-slot-card").forEach(card => {
-      card.addEventListener("click", () => {
-        document.querySelectorAll(".photo-slot-card").forEach(c => {
-          c.classList.remove("is-active");
-          c.setAttribute("aria-pressed", "false");
-        });
-        card.classList.add("is-active");
-        card.setAttribute("aria-pressed", "true");
-        const f = fichasPodio[Number(card.dataset.slot)];
-        document.getElementById("slot-det-title").textContent = f.titulo;
-        document.getElementById("slot-det-player").textContent = f.registro;
-        document.getElementById("slot-det-context").textContent = f.contexto;
-        document.getElementById("slot-det-credit").textContent = f.logros;
+    const tarjetas = [...document.querySelectorAll(".photo-slot-card")];
+    let seleccionado = 0;
+    function seleccionarGoleador(indice) {
+      seleccionado = (indice + fichasPodio.length) % fichasPodio.length;
+      const f = fichasPodio[seleccionado];
+      const g = goleadores.find(j => j.nombre === f.titulo);
+      tarjetas.forEach(c => {
+        const activo = Number(c.dataset.slot) === seleccionado;
+        c.classList.toggle("is-active", activo);
+        c.setAttribute("aria-pressed", String(activo));
       });
-    });
+      const texto = (id, valor) => document.getElementById(id).textContent = valor;
+      texto("slot-position", `${seleccionado + 1} de ${fichasPodio.length}`);
+      texto("slot-rank", `${seleccionado + 1}.º lugar histórico`);
+      texto("slot-det-title", g.nombre);
+      texto("slot-total", g.total);
+      texto("slot-oficial", g.oficiales);
+      texto("slot-amistoso", g.amistosos);
+      texto("slot-det-context", f.contexto);
+      texto("slot-det-credit", f.logros);
+      document.getElementById("slot-bar-oficial").style.width = `${g.oficiales / g.total * 100}%`;
+      document.getElementById("slot-bar-amistoso").style.width = `${g.amistosos / g.total * 100}%`;
+    }
+    tarjetas.forEach(card => card.addEventListener("click", () => seleccionarGoleador(Number(card.dataset.slot))));
+    document.getElementById("slot-prev").addEventListener("click", () => seleccionarGoleador(seleccionado - 1));
+    document.getElementById("slot-next").addEventListener("click", () => seleccionarGoleador(seleccionado + 1));
+    seleccionarGoleador(0);
 
     render();
   

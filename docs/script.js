@@ -324,7 +324,7 @@ hitos: [
     const pista = document.getElementById("barra-progreso-contenedor");
     const relleno = document.getElementById("barra-progreso-relleno");
     const enlacesNav = document.querySelectorAll(".enlace-nav");
-    const secciones = document.querySelectorAll("main section[id]");
+    const secciones = document.querySelectorAll("main section[id], main article#evolucion");
 
     if (!pista || !relleno) {
       return;
@@ -349,7 +349,7 @@ hitos: [
       const desplazamientoReferencia = scrollActual + 140;
 
       secciones.forEach(function (sec) {
-        if (sec.offsetTop <= desplazamientoReferencia) {
+        if (sec.getBoundingClientRect().top + scrollActual <= desplazamientoReferencia) {
           seccionActivaId = sec.id;
         }
       });
@@ -551,6 +551,7 @@ hitos: [
         seleccionarPeriodo(indiceActivo + 1, false);
       });
     }
+    seleccionarPeriodo(0, false);
   }
 
   /* ------------------------------------------------------------------------
@@ -573,15 +574,15 @@ hitos: [
       const etiqueta=DATOS_AUTORES.comparador.indicadores[indicador];
       const campo=campos[indicador];
       const lista=datos.filter(r=>tipo==='todos'||r.Tipo===(tipo==='oficiales'?'Oficial':'Amistoso')).map(r=>({...r,victoria:r.Resultado==='Victoria'?100:0}));
-      $('meta-fuente').textContent='Partidos de La Roja · elaboración propia (base preliminar)';
-      $('meta-unidad').textContent=etiqueta.unidad;
+
+
       $('meta-partidos').textContent=lista.length;
       $('tabla-col-indicador').textContent=etiqueta.nombre;
       $('tabla-comparador-caption').textContent=etiqueta.nombre+' · '+DATOS_AUTORES.comparador.etiquetasTipo[tipo];
       $('tabla-comparador-cuerpo').replaceChildren();
       nombres.forEach((nombre,i)=>{
         const grupo=lista.filter(r=>r.Generacion===nombre);const valor=grupo.length?grupo.reduce((s,r)=>s+Number(r[campo]),0)/grupo.length:null;
-        const tr=document.createElement('tr');[nombre,['1990–1997','1998–2006','2007–2017','2018–2026'][i],grupo.length,valor===null?'Sin registros':fmt.format(valor)+(indicador==='victorias'?' %':''),'Base preliminar'].forEach((v,j)=>{const td=document.createElement(j===0?'th':'td');if(j===0)td.scope='row';td.textContent=v;tr.append(td)});$('tabla-comparador-cuerpo').append(tr);
+        const tr=document.createElement('tr');[nombre,['1990–1997','1998–2006','2007–2017','2018–2026'][i],grupo.length,valor===null?'Sin registros':fmt.format(valor)+(indicador==='victorias'?' %':''),'Base reclasificada'].forEach((v,j)=>{const td=document.createElement(j===0?'th':'td');if(j===0)td.scope='row';td.textContent=v;tr.append(td)});$('tabla-comparador-cuerpo').append(tr);
       });
       $('comparador-estado-vivo').textContent=etiqueta.nombre+', '+lista.length+' partidos.';
       if(vista==='tabla')return;
@@ -613,53 +614,60 @@ hitos: [
      9. ANÁLISIS DEL RENDIMIENTO: INTERACCIÓN SOBRE LOS 4 ESPACIOS DE LA CANCHA
      ------------------------------------------------------------------------ */
   function inicializarModuloCancha() {
-    const zonas = document.querySelectorAll(".zona-tactica");
-    const etiqueta = document.getElementById("cancha-detalle-etiqueta");
-    const texto = document.getElementById("cancha-detalle-texto");
-
-    if (!zonas.length) {
-      return;
-    }
-
+    const $ = id => document.getElementById(id);
+    const modulo = $("cancha-interactiva");
+    if (!modulo) return;
+    const zonas = [...modulo.querySelectorAll(".zona-tactica")];
     const original = window.ALTAIR_EQUIPO;
-    if (original && original.datasets) {
-      const oficiales = Object.values(original.datasets)[0].filter(r => r.Tipo === "Oficial");
-      const grupos = original.encoding.x.sort.map(nombre => ({nombre, filas: oficiales.filter(r => r.Generacion === nombre)})).filter(g=>g.filas.length);
-      const config = {
-        victorias: {campo:"victoria", sufijo:" %", unidad:"de victorias", menor:false},
-        ataque: {campo:"Goles_Chile", sufijo:"", unidad:"goles a favor por partido", menor:false},
-        defensa: {campo:"Goles_Rival", sufijo:"", unidad:"goles recibidos por partido", menor:true},
-        diferencia: {campo:"Dif_Goles", sufijo:"", unidad:"de diferencia de goles por partido", menor:false}
-      };
-      const fmt = new Intl.NumberFormat("es-CL", {minimumFractionDigits:2,maximumFractionDigits:2});
-      Object.entries(config).forEach(([clave, conf])=>{
-        const ranking=grupos.map(g=>({nombre:g.nombre, n:g.filas.length, valor:g.filas.reduce((s,r)=>s+(conf.campo==="victoria"?(r.Resultado==="Victoria"?100:0):Number(r[conf.campo])),0)/g.filas.length})).sort((a,b)=>conf.menor?a.valor-b.valor:b.valor-a.valor);
-        if(!ranking.length)return;
-        const lider=ranking[0], segundo=ranking[1];
-        const valor=v=>(clave==="diferencia"&&v>0?"+":"")+fmt.format(v)+conf.sufijo;
-        const nodo=document.getElementById("cancha-valor-"+clave);
-        if(nodo)nodo.textContent=valor(lider.valor)+" · "+lider.nombre;
-        DATOS_AUTORES.zonasCancha[clave].texto=lider.nombre+" registra "+valor(lider.valor)+" "+conf.unidad+" ("+lider.n+" partidos)."+(segundo?" Le sigue "+segundo.nombre+", con "+valor(segundo.valor)+".":"")+" Cifras preliminares de los encuentros etiquetados como oficiales.";
-      });
-      if(texto)texto.textContent=DATOS_AUTORES.zonasCancha.victorias.texto;
+    if (!original || !original.datasets) return;
+    const oficiales = Object.values(original.datasets)[0].filter(r => r.Tipo === "Oficial");
+    const grupos = original.encoding.x.sort.map(nombre => ({nombre, filas: oficiales.filter(r => r.Generacion === nombre)})).filter(g => g.filas.length);
+    const config = {
+      victorias: {titulo:"Victorias",campo:"victoria",unidad:"Porcentaje de victorias",menor:false},
+      ataque: {titulo:"Ataque",campo:"Goles_Chile",unidad:"Goles anotados por partido",menor:false},
+      defensa: {titulo:"Defensa",campo:"Goles_Rival",unidad:"Goles recibidos por partido · Menos es mejor",menor:true},
+      diferencia: {titulo:"Diferencia de goles",campo:"Dif_Goles",unidad:"Diferencia de goles por partido",menor:false}
+    };
+    const fmt = new Intl.NumberFormat("es-CL", {minimumFractionDigits:2,maximumFractionDigits:2});
+    const formato = (clave, v) => (clave === "diferencia" && v > 0 ? "+" : "") + fmt.format(v) + (clave === "victorias" ? " %" : "");
+    const rankings = {};
+    for (const [clave, conf] of Object.entries(config)) {
+      const filas = grupos.map(g => ({nombre:g.nombre,n:g.filas.length,valor:g.filas.reduce((s,r)=>s+(conf.campo==="victoria"?(r.Resultado==="Victoria"?100:0):Number(r[conf.campo])),0)/g.filas.length}));
+      const ranking = [...filas].sort((a,b)=>conf.menor?a.valor-b.valor:b.valor-a.valor);
+      rankings[clave] = {filas, ranking};
+      if (ranking.length) $("cancha-valor-"+clave).textContent = formato(clave,ranking[0].valor);
     }
-    zonas.forEach(function (zona) {
-      zona.addEventListener("click", function () {
-        const clave = zona.getAttribute("data-zona");
-        const info = DATOS_AUTORES.zonasCancha[clave];
-
-        zonas.forEach(function (z) {
-          const activa = z === zona;
-          z.classList.toggle("activa", activa);
-          z.setAttribute("aria-pressed", activa ? "true" : "false");
-        });
-
-        if (info) {
-          if (etiqueta) etiqueta.textContent = info.etiqueta;
-          if (texto) texto.textContent = info.texto;
-        }
-      });
-    });
+    function seleccionar(clave) {
+      const conf=config[clave], datos=rankings[clave];
+      if (!conf || !datos || !datos.ranking.length) return;
+      const [lider, segundo] = datos.ranking;
+      modulo.dataset.activa=clave;
+      zonas.forEach(z => {const activa=z.dataset.zona===clave;z.classList.toggle("activa",activa);z.setAttribute("aria-pressed",String(activa));});
+      $("cancha-detalle-etiqueta").textContent=conf.titulo+" · Mejor registro";
+      $("cancha-lider-valor").textContent=formato(clave,lider.valor);
+      $("cancha-lider-nombre").textContent=lider.nombre;
+      const dorada=datos.filas.find(g=>g.nombre==="Generación Dorada");
+      const posterior=datos.filas.find(g=>g.nombre==="Post Generación Dorada");
+      let relato=lider.nombre+" lidera este indicador en "+lider.n+" encuentros oficiales registrados.";
+      if(clave==="victorias" && dorada && posterior) relato="La Generación Dorada ganó "+formato(clave,dorada.valor)+" de sus "+dorada.n+" partidos oficiales registrados. En el período posterior, esa proporción cayó al "+formato(clave,posterior.valor)+".";
+      if(clave==="ataque" && segundo) relato="La Generación Dorada registra el mayor promedio goleador, seguida por "+segundo.nombre+" ("+formato(clave,segundo.valor)+").";
+      if(clave==="defensa" && dorada) relato="La excepción: "+lider.nombre+" recibió menos goles por encuentro. La Generación Dorada quedó muy cerca, con "+formato(clave,dorada.valor)+". Su superioridad no fue absoluta.";
+      if(clave==="diferencia" && posterior) relato="La Generación Dorada tuvo el mejor saldo entre goles anotados y recibidos. El período posterior registra un balance de "+formato(clave,posterior.valor)+" por encuentro.";
+      $("cancha-detalle-texto").textContent=relato;
+      $("cancha-comparacion-unidad").textContent=conf.unidad;
+      const host=$("cancha-comparacion-filas");host.replaceChildren();
+      const max=Math.max(...datos.filas.map(g=>Math.abs(g.valor)),0.01);
+      for (const g of datos.filas) {
+        const fila=document.createElement("div");fila.className="cancha-comparacion-fila"+(g===lider?" lider":"");fila.setAttribute("role","listitem");
+        const cab=document.createElement("div");cab.className="cancha-fila-cabecera";
+        const nombre=document.createElement("span");nombre.textContent=g.nombre+(g===lider?" · Mejor registro":"");
+        const valor=document.createElement("strong");valor.textContent=formato(clave,g.valor);cab.append(nombre,valor);
+        const pista=document.createElement("div");pista.className="cancha-pista"+(clave==="diferencia"?" divergente":"");pista.setAttribute("aria-hidden","true");
+        const barra=document.createElement("span");barra.className="cancha-barra";const ancho=Math.abs(g.valor)/max*(clave==="diferencia"?50:100);barra.style.width=ancho+"%";barra.style.left=(clave==="diferencia"?(g.valor<0?50-ancho:50):0)+"%";pista.append(barra);fila.append(cab,pista);host.append(fila);
+      }
+    }
+    zonas.forEach(z=>z.addEventListener("click",()=>seleccionar(z.dataset.zona)));
+    seleccionar("victorias");
   }
 
   /* Evolución anual: misma base que el comparador. Sin interpolar años vacíos. */

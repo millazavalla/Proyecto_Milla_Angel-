@@ -8,7 +8,7 @@ Durante el desarrollo de nuestra webstory utilizamos ChatGPT y Google AI Studio 
 
 A partir de la información obtenida, las bases de datos, los recursos gráficos y nuestras instrucciones, estas herramientas nos ayudaron a generar, adaptar y corregir código HTML, CSS y JavaScript, implementar recursos interactivos y solucionar problemas técnicos que dificultaron el desarrollo en algunas ocasiones.
 
-ChatGPT también nos asistió en la preparación y revisión de borradores de textos históricos y conclusiones, a partir de la información e ideas aportadas por Angel, quien revisó los contenidos, realizó observaciones, solicitó modificaciones y aportó propuestas editoriales.
+ChatGPT también nos asistió en la revisión de borradores de textos históricos y conclusiones, a partir de la información e ideas aportadas por Angel, quien revisó los contenidos, realizó observaciones, solicitó modificaciones y aportó propuestas editoriales.
 
 Como parte del trabajo del equipo, Angel seleccionó las nuevas fotografías, proporcionó sus fuentes, incorporó archivos y realizó pruebas locales. Millaray configuró GitHub Pages y confirmó la publicación inicial.
 

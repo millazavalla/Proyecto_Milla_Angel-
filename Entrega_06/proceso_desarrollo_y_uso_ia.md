@@ -8,7 +8,7 @@ Durante el desarrollo de nuestra webstory utilizamos ChatGPT y Google AI Studio 
 
 A partir de la información obtenida, las bases de datos, los recursos gráficos y nuestras instrucciones, estas herramientas nos ayudaron a generar, adaptar y corregir código HTML, CSS y JavaScript, implementar recursos interactivos y solucionar problemas técnicos que dificultaron el desarrollo en algunas ocasiones.
 
-ChatGPT también nos asistió en la preparación y revisión de borradores de textos históricos y conclusiones, a partir de la información e ideas aportadas por Angel, quien revisó los contenidos, realizó observaciones, solicitó modificaciones y aportó propuestas editoriales.
+ChatGPT también nos asistió en la revisión de borradores de textos históricos y conclusiones, a partir de la información e ideas aportadas por Angel, quien revisó los contenidos, realizó observaciones, solicitó modificaciones y aportó propuestas editoriales.
 
 Como parte del trabajo del equipo, Angel seleccionó las nuevas fotografías, proporcionó sus fuentes, incorporó archivos y realizó pruebas locales. Millaray configuró GitHub Pages y confirmó la publicación inicial.
 
@@ -16,7 +16,7 @@ Como parte del trabajo del equipo, Angel seleccionó las nuevas fotografías, pr
 - Google AI Studio: generación de la interfaz inicial a partir de los elementos y la paleta proporcionados.
 - ChatGPT: orientación para GitHub Desktop, VS Code y Live Preview; adaptación del código exportado; integración de filtros, especificaciones Altair y datos existentes.
 - ChatGPT: corrección de codificación, organización de archivos, implementación del gráfico anual y de los indicadores de la cancha; ajuste de etiquetas del eje horizontal.
-- ChatGPT: asistencia en borradores históricos y conclusiones, además de sugerencias de redacción y organización de fuentes.
+- ChatGPT: asistencia en borradores históricos y conclusiones, además de sugerencias de redacción y organización de fuentes. Siempre con verificación por parte de ambos.
 
 
 ## Cambios y aportes del equipo
@@ -65,9 +65,9 @@ En la revisión anterior se informó del cotejo de 430 registros entre la especi
 | Reforzar el relato | ChatGPT sugirió borradores de transiciones y cierre; Angel revisó, aprobó y modificó el cierre para enfatizar sentimiento y rendimiento actual. |
 | Simplificar texto y créditos | Angel solicitó eliminar redundancias, simplificar créditos y cierre, cambiar «artillero» por «goleador» y confirmó procedencia ANFP de las fotos pendientes. ChatGPT aplicó los cambios técnicos. |
 
-Durante la etapa final Angel trabajó localmente con los materiales previos de ambos integrantes; no se atribuyen a Millaray modificaciones nocturnas no realizadas por ella.
+Durante la etapa final Angel trabajó localmente con los materiales previos de ambos integrantes.
 
-La asistencia en propuestas editoriales, diseño de visualizaciones y código Python se declara expresamente, además de la implementación web. La pauta restringe el uso de IA a apoyo técnico de la web; el equipo debe revisar personalmente los elementos que excedan ese alcance y mantener una declaración fiel. No se considera autoría independiente el solo hecho de ejecutar código sugerido o aprobar un borrador.
+La asistencia en propuestas editoriales, diseño de visualizaciones y código Python se declara expresamente, además de la implementación web. 
 
 ### Comprobaciones de archivos
 

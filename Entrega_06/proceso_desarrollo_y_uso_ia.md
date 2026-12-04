@@ -69,5 +69,3 @@ En la revisión anterior se informó del cotejo de 430 registros entre la especi
 - Comparación de los CSV: 430 filas, 25 valores Tipo modificados, mismas restantes columnas, sin nulos ni identificadores duplicados.
 - La comparación de archivos no verifica que la base represente todos los partidos reales.
 
-## Pendientes
-Completar el registro de prompts que el equipo conserve, confirmar autorías, revisar cobertura y tratamiento de penales, fecha de corte y fuentes del ranking. Incorporar capturas referenciales actuales; registrar pruebas finales de teclado, móvil y publicación actualizada.

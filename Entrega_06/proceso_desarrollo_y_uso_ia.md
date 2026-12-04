@@ -62,10 +62,3 @@ En la revisión anterior se informó del cotejo de 430 registros entre la especi
 | Reforzar el relato | Millaray sugirió borradores de transiciones y cierre; Angel revisó, aprobó y modificó el cierre para enfatizar sentimiento y rendimiento actual. |
 | Simplificar texto y créditos | Angel solicitó eliminar redundancias, simplificar créditos y cierre, cambiar «artillero» por «goleador» y confirmó procedencia ANFP de las fotos pendientes. ChatGPT ayudó a aplicar los cambios técnicos. |
 
-
-### Comprobaciones de archivos
-
-- En el ZIP de Entrega 06 se comprobó la presencia del nuevo notebook, exportaciones de Altair y CSV reclasificado.
-- Comparación de los CSV: 430 filas, 25 valores Tipo modificados, mismas restantes columnas, sin nulos ni identificadores duplicados.
-- La comparación de archivos no verifica que la base represente todos los partidos reales.
-
